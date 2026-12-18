@@ -3,3 +3,9 @@ cache/
 output/
 __pycache__/
 .ruff_cache/
+.DS_Store
+.venv/
+.pytest_cache/
+.env
+*.npz
+*.npy
